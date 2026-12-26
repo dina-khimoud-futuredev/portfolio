@@ -1,9 +1,11 @@
 {
   "files": {
-    "main.js": "/portfolio/static/js/main.2d25d622.js",
+    "main.js": "/portfolio/static/js/main.aa044a1d.js",
     "static/css/266.0af73b6d.chunk.css": "/portfolio/static/css/266.0af73b6d.chunk.css",
     "static/js/266.f943b514.chunk.js": "/portfolio/static/js/266.f943b514.chunk.js",
     "static/js/113.f92333c4.chunk.js": "/portfolio/static/js/113.f92333c4.chunk.js",
+    "static/media/word-prediction.png": "/portfolio/static/media/word-prediction.bab8222d274d245d9954.png",
+    "static/media/ai-agent.png": "/portfolio/static/media/ai-agent.9ca5cc914435a05a9bef.png",
     "static/media/sac.png": "/portfolio/static/media/sac.5dff62eb1d0d4f6bc006.png",
     "static/media/vie2.png": "/portfolio/static/media/vie2.69b971ba23290e4df5eb.png",
     "static/media/ViewAllCardImg.png": "/portfolio/static/media/ViewAllCardImg.bcf9afebefb5100b4e96.png",
@@ -24,12 +26,16 @@
     "static/media/8.png": "/portfolio/static/media/8.2a01a20f636814a1e759.png",
     "static/media/7.png": "/portfolio/static/media/7.c45441399c56e4a52f04.png",
     "static/media/game.png": "/portfolio/static/media/game.3c61d3023efff256be51.png",
+    "static/media/1-1.png": "/portfolio/static/media/1-1.7bf1b08363697b0bc640.png",
     "static/media/6.png": "/portfolio/static/media/6.6bc08049311e7947f1fb.png",
     "static/media/4.png": "/portfolio/static/media/4.f8b20209e88c176faa4c.png",
+    "static/media/4-4.png": "/portfolio/static/media/4-4.a26eb39d62d5e2b92264.png",
     "static/media/3.png": "/portfolio/static/media/3.2167708bd89187f916fe.png",
     "static/media/1.png": "/portfolio/static/media/1.fdd6da255c9969d65104.png",
+    "static/media/2-2.png": "/portfolio/static/media/2-2.e07744247b8123bc2d92.png",
     "static/media/F.png": "/portfolio/static/media/F.6e0ce482a02bb5f00ad1.png",
     "static/media/K.png": "/portfolio/static/media/K.dc7594944b0f4ed900ff.png",
+    "static/media/3-3.png": "/portfolio/static/media/3-3.a6af0ddb65af66e02d34.png",
     "static/media/index+categories.png": "/portfolio/static/media/index+categories.1fe2c7da1225ee0e64e4.png",
     "static/media/9.png": "/portfolio/static/media/9.0cdb43286c996c68d6c4.png",
     "static/media/5.png": "/portfolio/static/media/5.75130c9a508c9065fd9f.png",
@@ -49,6 +55,7 @@
     "static/media/sonatrach.png": "/portfolio/static/media/sonatrach.34653f2ae7a227a6835c.png",
     "static/media/10.png": "/portfolio/static/media/10.fd4b96f168f55640093e.png",
     "static/media/ulco.png": "/portfolio/static/media/ulco.15c1861a827605da1f39.png",
+    "static/media/saintgobain.png": "/portfolio/static/media/saintgobain.d6e7e3b6335aea593ca4.png",
     "static/media/ia.png": "/portfolio/static/media/ia.3a8dd54c29153e0d1428.png",
     "static/media/2.png": "/portfolio/static/media/2.002ce685c2d66d109e06.png",
     "static/media/slick.svg": "/portfolio/static/media/slick.2630a3e3eab21c607e21.svg",
@@ -56,12 +63,12 @@
     "static/media/slick.ttf": "/portfolio/static/media/slick.c94f7671dcc99dce43e2.ttf",
     "static/media/slick.woff": "/portfolio/static/media/slick.295183786cd8a1389865.woff",
     "index.html": "/portfolio/index.html",
-    "main.2d25d622.js.map": "/portfolio/static/js/main.2d25d622.js.map",
+    "main.aa044a1d.js.map": "/portfolio/static/js/main.aa044a1d.js.map",
     "266.0af73b6d.chunk.css.map": "/portfolio/static/css/266.0af73b6d.chunk.css.map",
     "266.f943b514.chunk.js.map": "/portfolio/static/js/266.f943b514.chunk.js.map",
     "113.f92333c4.chunk.js.map": "/portfolio/static/js/113.f92333c4.chunk.js.map"
   },
   "entrypoints": [
-    "static/js/main.2d25d622.js"
+    "static/js/main.aa044a1d.js"
   ]
 }
