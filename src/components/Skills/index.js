@@ -166,14 +166,7 @@ const Skills = ({ skillsData }) => {
         </SkillsContainer>
 
 
-        <Philosophy>
-          <strong>Programming</strong>
-          <p>
-            Code is only the visible part of programming. The real value lies in logic, analysis, and problem-solving.
-            Programming languages and frameworks are merely tools that allow us to turn complex requirements into effective and concrete solutions.
-          </p>
-        </Philosophy>
-
+       
 
       </Wrapper>
     </Container>

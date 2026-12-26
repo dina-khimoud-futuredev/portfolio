@@ -8,6 +8,7 @@ import Contact from '../components/Contact';
 import Footer from '../components/Footer';
 import ProjectDetails from '../components/ProjectDetails'; 
 import styled from "styled-components";
+import EngineeringMindset from '../components/EngineeringMindset';
 
 const Wrapper = styled.div`
   background: linear-gradient(38.73deg, rgba(204, 0, 187, 0.15) 0%, rgba(201, 32, 184, 0) 50%),
@@ -23,6 +24,7 @@ const Home = ({ firebaseData, openModal, setOpenModal }) => {
     <>
       <Navbar navbarData={firebaseData.Bio || {}} sections={['About', 'Skills', 'Experience', 'Projects', 'Education']} />
       <HeroSection heroData={firebaseData.Bio || {}} />
+      <EngineeringMindset />
 
       <Wrapper>
         <Skills skillsData={firebaseData.skills || []} />

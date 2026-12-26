@@ -74,7 +74,7 @@ const ExperienceTimeline = ({ experiences }) => {
       <Wrapper>
         <Title>Experience</Title>
         <Desc>
-       I have practical experience as a developer from two internships
+       From academic foundations to real-world engineering challenges.
         </Desc>
         <TimelineSection>
           {experiences?.map((experience, index) => (

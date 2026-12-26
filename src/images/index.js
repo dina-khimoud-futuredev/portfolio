@@ -14,7 +14,8 @@ import addCategoryImg from './add_category.png';
 import addDirectorImg from './add_director.png';
 import addFilmImg from './add_film.png';
 import dashboardImg from './dashboard.png';
-
+import aiAgentImg from "./ai-agent.png";
+import wordPredictionImg from "./word-prediction.png";
 
 
 
@@ -31,10 +32,16 @@ import scrumble9 from './9.png';
 
 
 
+
 import fashionCnn from './10.png';
 import fashionDnn from './11.png';
 import fashionCurves from './12.png';
 
+// Images du projet Revision Manager
+import revisionStats from './1-1.png';
+import revisionSessions from './2-2.png';
+import revisionMatieres from './3-3.png';
+import revisionHome from './4-4.png';
 
 // --- Images du projet FullStack JS ---
 
@@ -56,6 +63,9 @@ import trafficGraph from './E.png';
 
 import edidebs from './edidebs.png';
 import sonatrach from './sonatrach.png';
+
+import saintGobain from './saintgobain.png';
+import laboccaz from './laboccaz.png';
 
 
 import ulco from './ulco.png';
@@ -82,7 +92,10 @@ export const viePlanifieeImages = [
   vie3
 ];
 export const edidebsImg = edidebs;
+export const saintGobainImg = saintGobain;
+export const laboccazImg = laboccaz;
 
+export const aiAgentImages = [aiAgentImg];
 
 export const trafficImages = [
   trafficMain,
@@ -97,7 +110,7 @@ export const franceMapImages = [
   franceMap1,
   franceMap2
 ];
-
+export { wordPredictionImg };
 
 export const fullstackJsImages = [
   fullstackList,
@@ -145,4 +158,11 @@ export const myMoviesImages = [
 
 
 
+
+export const revisionManagerImages = [
+    revisionStats,
+    revisionHome,
+    revisionMatieres,
+    revisionSessions
+];
 

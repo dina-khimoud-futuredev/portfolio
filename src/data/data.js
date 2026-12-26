@@ -1,44 +1,53 @@
 // src/data/data.js
 
-import { myMoviesImages, scrumbleImages, fashionMnistImages, fullstackJsImages, franceMapImages, othelloImages, trafficImages, edidebsImg, sonatrachImg, ulcoImg, ummtoImg, gameAiImages, storeManagementImages, monSacElegantImages, viePlanifieeImages } from '../images';
-
+import { myMoviesImages, scrumbleImages, fashionMnistImages, fullstackJsImages, franceMapImages, othelloImages, trafficImages, edidebsImg, sonatrachImg, ulcoImg, ummtoImg, gameAiImages, storeManagementImages, monSacElegantImages, viePlanifieeImages, saintGobainImg, laboccazImg, revisionManagerImages, aiAgentImages, wordPredictionImg} from '../images';
 
 
 export const firebaseData = {
   Bio: {
     name: "Dina KHIMOUD",
-    description: "Passionate about software application development, I have expertise in Frontend, Backend, and software architectures. Curious and detail-oriented, I create efficient and intuitive solutions while focusing on quality, maintainability, and user experience. As an aspiring developer, I am ready to take on new challenges and actively contribute to innovative projects.",
-    roles: "Future Software Applications Developer.",
+    description: "I design scalable and maintainable software by connecting Full-Stack development, software architecture, AI agents and DevOps. I am particularly interested in intelligent automation, complex problem-solving and continuous improvement. My goal is to build solutions that not only meet today's needs but are also designed to evolve with tomorrow's challenges." ,roles: "Software Engineering | Full-Stack, AI & DevOps",
     github: "https://github.com/dina-khimoud-futuredev",
     linkedin: "https://www.linkedin.com/in/dina-khimoud/",
     resume: "https://drive.google.com/file/d/1qGn71K9MrddQSwdL6eUcZGu6mSoh5Es5/view?usp=sharing"
   },
-  skills: [
+ skills: [
     {
-      title: "Frontend",
+      title: "Frontend & Mobile Development",
       skills: [
         { name: "HTML5" },
         { name: "CSS3" },
         { name: "JavaScript" },
+        { name: "TypeScript" },
         { name: "Angular" },
-        { name: "React" },
+        { name: "React.js" },
         { name: "Flutter" },
+        { name: "JavaFX" },
+        { name: "UI/UX Design" },
         { name: "Three.js" },
         { name: "WebGL" }
       ]
     },
     {
-      title: "Backend & Bases de Données",
+      title: "Backend & Databases",
       skills: [
+        { name: "C#" },
+        { name: ".NET Core" },
+        { name: "ASP.NET Core" },
+        { name: "SignalR" },
+        { name: "Java" },
+        { name: "Spring Boot" },
         { name: "Node.js" },
         { name: "Express.js" },
         { name: "PHP" },
-        { name: "Spring Boot" },
-        { name: "Java" },
         { name: "Python" },
         { name: "C" },
         { name: "C++" },
+        { name: "Rust" },
+        { name: "REST APIs" },
+        { name: "Webhooks" },
         { name: "JWT" },
+        { name: "PostgreSQL" },
         { name: "MySQL" },
         { name: "MariaDB" },
         { name: "MongoDB" },
@@ -46,21 +55,70 @@ export const firebaseData = {
       ]
     },
     {
-      title: "Développement Logiciel & Outils",
+      title: "Software Engineering & DevOps",
       skills: [
+        { name: "Software Architecture" },
+        { name: "Design Patterns" },
+        { name: "Object-Oriented Programming" },
         { name: "UML" },
         { name: "SOLID" },
         { name: "MVC" },
+        { name: "Microservices" },
         { name: "Refactoring" },
-        { name: "Tests" },
+        { name: "Software Testing" },
+        { name: "Debugging" },
+        { name: "Problem Solving" },
+        { name: "Agile Methodologies" },
+        { name: "Scrum" },
+        { name: "Kanban" },
+        { name: "CI/CD" },
+        { name: "Git" },
+        { name: "GitHub" },
+        { name: "GitLab CI" },
+        { name: "Maven" },
+        { name: "Visual Studio" },
         { name: "VS Code" },
         { name: "IntelliJ IDEA" },
         { name: "Postman" },
         { name: "MySQL Workbench" },
         { name: "Bonita Studio" },
-        { name: "Git" },
-        { name: "GitHub" },
-        { name: "GitLab CI" }
+        { name: "Bubble.io" },
+        { name: "Odoo" }
+      ]
+    },
+    {
+      title: "Artificial Intelligence & Machine Learning",
+      skills: [
+        { name: "Artificial Intelligence" },
+        { name: "Machine Learning" },
+        { name: "Deep Learning" },
+        { name: "TensorFlow" },
+        { name: "Keras" },
+        { name: "CNN" },
+        { name: "DNN" },
+        { name: "Large Language Models (LLMs)" },
+        { name: "LangChain" },
+        { name: "Ollama" },
+        { name: "NumPy" },
+        { name: "Matplotlib" }
+      ]
+    },
+    {
+      title: "Embedded Systems & High-Performance Computing",
+      skills: [
+        { name: "Embedded Systems" },
+        { name: "AVR Programming" },
+        { name: "ATmega328P" },
+        { name: "Microcontrollers" },
+        { name: "SimulIDE" },
+        { name: "Parallel Programming" },
+        { name: "High-Performance Computing (HPC)" },
+        { name: "OpenMP" },
+        { name: "MPI" },
+        { name: "AVX" },
+        { name: "Performance Optimization" },
+        { name: "Industry 4.0" },
+        { name: "Digital Manufacturing" }
       ]
     },
     {
@@ -79,12 +137,43 @@ export const firebaseData = {
         { name: "ARP" },
         { name: "ICMP" },
         { name: "Network Programming" },
+        { name: "Network Security" },
+        { name: "Application Security" },
         { name: "Haskell" }
       ]
     }
-  ],
+],
 
   experience: [
+    {
+      id: 4,
+      role: "Software Development Engineer Apprentice",
+      company: "Saint-Gobain Glass, Thourotte, France",
+      date: "September 2026 - Present",
+      desc: `Development of large-scale, mission-critical web and mobile applications dedicated to industrial performance, used across more than 450 software installations worldwide, within the Digital Manufacturing Transformation team, contributing to digital transformation and Industry 4.0 initiatives. 
+      Advanced problem-solving within complex, high-load software architectures.
+      Continuous innovation to optimize application performance and user experience.
+      Design of modern, intuitive and scalable UI/UX interfaces.
+      Software maintenance, debugging, code quality, maintainability and reliability.
+      International collaboration on strategic and interconnected industrial projects.
+
+      Technologies & Skills: C#, ASP.NET Core, .NET, SignalR, React.js, TypeScript, Git, Advanced Problem-Solving and Industry 4.0.`,
+      link: "",
+      img: saintGobainImg
+    },
+    {
+      id: 3,
+      role: "Fullstack Web Developer Intern",
+      company: "LABOCCAZ, Vannes, France",
+      date: "May 2026 - August 2026",
+      desc: `Design and development of a quotation and invoicing management system, including quotation creation, invoice generation, payment tracking and credit note management.
+
+      Development of an integration solution connecting low-code platforms and web applications using Java Spring Boot, React.js, PostgreSQL, Bubble.io and Odoo.
+
+      Design and implementation of REST APIs and Webhooks for data synchronization between heterogeneous systems. Software testing, technical documentation, version control and project management using Git.`,
+      link: "",
+      img: laboccazImg
+    },
     {
       id: 1,
       role: "Fullstack Developer Intern",
@@ -291,7 +380,75 @@ Workflow optimization and process automation.`,
       member: null
     },
     {
-      id: 11,
+    id: 11,
+    title: "AI Agent – Intelligent Task Orchestration",
+    date: "2026",
+    description:
+        "Development of an LLM-powered AI agent using LangGraph and Ollama, capable of orchestrating external tools, interacting with REST APIs and managing contextual information. The system integrates human-in-the-loop validation to ensure responsible automation.",
+    image: aiAgentImages[0],
+    images: aiAgentImages,
+    tags: [
+        "Python",
+        "LangGraph",
+        "LangChain",
+        "Ollama",
+        "Gemma",
+        "REST API"
+    ],
+    category: "AI/Machine Learning",
+    github: "https://github.com/dina-khimoud-futuredev/ai-agent-orchestration",
+    webapp: "",
+    },
+    {
+    id: 12,
+    title: "Revision Manager – Smart Study Planning",
+    date: "May 2026",
+    description:
+        "A full-stack web application designed to optimize study planning through subject management, revision scheduling, interactive statistics and automatic Google Calendar synchronization. The application integrates RESTful APIs, JWT authentication and a multilingual user interface.",
+    image: revisionManagerImages[0],
+    images: revisionManagerImages,
+    tags: [
+        "React",
+        "Node.js",
+        "Express.js",
+        "MySQL",
+        "REST API",
+        "JWT",
+        "Google Calendar API",
+        "Chart.js",
+        "Vitest"
+    ],
+    category: "FullStack/Mobile",
+    github: "https://github.com/dina-khimoud-futuredev/revision-manager",
+    webapp: "",
+   },
+   {
+    id: 13,
+    title: "Contextual Word Prediction – NLP & Deep Learning Research",
+    date: "May 2026",
+    description:
+    "An experimental research project focused on semantic and contextual word prediction in French using Word2Vec and CamemBERT. Leveraging a corpus of approximately 590,000 sentences, the study investigates word embeddings, semantic relationships, dimensionality reduction through PCA and t-SNE, and comparative model performance. Experimental results demonstrate the effectiveness of contextual language models, with CamemBERT achieving 80% Top-10 accuracy.",
+    image: wordPredictionImg,
+    images: [wordPredictionImg],
+    tags: [
+        "Python",
+        "NLP",
+        "Deep Learning",
+        "Word2Vec",
+        "CamemBERT",
+        "Transformers",
+        "PyTorch",
+        "Scikit-learn",
+        "Gensim",
+        "PCA",
+        "t-SNE"
+    ],
+    category: "Deep Learning",
+    github: "https://github.com/dina-khimoud-futuredev/contextual-word-prediction",
+    webapp: "",
+    },
+    {
+      id: 14,
       title: "Planned Life – Productivity App",
       date: "2024",
       tags: ["Node.js", "Flutter", "MongoDB", "REST API", "Productivity"],
@@ -314,12 +471,21 @@ Workflow optimization and process automation.`,
   ],
   education: [
     {
+      id: 0,
+      school: "Université du Littoral Côte d’Opale, Calais, France",
+      degree: "Master 2 Computer Science, Software Engineering",
+      date: "2026/2027",
+      img: ulcoImg,
+      average: "In progress",
+      desc: "Computer Science: software architectures, advanced object-oriented programming and design patterns, network and application security, advanced agile methodologies, DevOps practices (CI/CD, automation, continuous integration and deployment), mobile application development, embedded systems and microcontroller programming. High-Performance Computing: parallel programming, performance optimization and programming languages. Open-Source Technologies: Rust programming, PostgreSQL database management, artificial intelligence and Large Language Models (LLMs)."
+    },
+    {
       id: 1,
       school: "Université du Littoral Côte d’Opale, Calais, France",
       degree: "Master 1 Computer Science, Software Engineering",
       date: "2025/2026",
       img: ulcoImg,
-      average: "14/20 (S1)",
+      average: "14/20",
       desc: "Computer Science: development of free software applications (web, mobile, multi-tier), design of distributed architectures, agile methodologies (Scrum, Kanban) and DevOps practices (CI/CD, Git, testing, continuous integration), administration of open-source infrastructures (Linux, virtualization, network services), system and application security, migration to open-source solutions, legal and economic aspects of free software, introduction to research and entrepreneurship. Mathematics / Theory: advanced algorithms, functional programming, machine learning, formal logic."
     },
     {
@@ -328,7 +494,7 @@ Workflow optimization and process automation.`,
       degree: "Bachelor 3 Computer Science",
       date: "2024/2025",
       img: ulcoImg,
-      average: "12/20",
+      average: "13/20",
       desc: "Computer Science: study of functional programming (Haskell), advanced object-oriented programming (C++), advanced networks and databases (PL/SQL - Oracle), software engineering, advanced AI, system and network administration, IT (automata, Turing machines, algorithm complexity), fullstack development (JavaScript, Node.js, Express, MongoDB), computer graphics and real-time 3D rendering (WebGL, Three.js). Mathematics: probability and statistics."
     },
     {

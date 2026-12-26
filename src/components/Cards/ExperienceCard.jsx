@@ -75,15 +75,15 @@ const Top = styled.header`
 `;
 
 const Image = styled.img`
-    height: 50px;
-    background-color: #000;
-    border-radius: 10px;
-    margin-top: 4px;
-    @media only screen and (max-width: 768px) {
-        height: 40px;
-    }
+    width: 65px;
+    height: 65px;
+    border-radius: 12px;
+    object-fit: contain;
+    background-color: white;
+    padding: 4px;
+    box-sizing: border-box;
+    flex-shrink: 0;
 `;
-
 const Body = styled.div`
     width: 100%;
     display: flex;
